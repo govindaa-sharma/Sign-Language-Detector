@@ -1,1 +1,1 @@
-# Sign-Language-Detector
+Plant Disease Detector
